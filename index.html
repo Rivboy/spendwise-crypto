@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpendWise Crypto - Can I afford this?</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>SpendWise Crypto</h1>
+<p>Can I afford this? Crypto prices in plain naira for beginners.</p>
+<p id="status">Loading live prices... Data by CoinGecko.</p>
+</header>
+<main>
+<section>
+<h2>Can I afford this?</h2>
+<label>Item cost (NGN) <input id="cost" type="number" min="0" placeholder="50000"></label>
+<label>Your budget (NGN) <input id="budget" type="number" min="0" placeholder="100000"></label>
+<label>Coin <select id="coin"></select></label>
+<button id="check" type="button">Check</button>
+<p id="affordResult" aria-live="polite"></p>
+</section>
+<section>
+<h2>NGN / USD converter</h2>
+<p>Uses the live USDT price as the naira-dollar rate.</p>
+<label>Amount in NGN <input id="ngn" type="number" min="0" placeholder="150000"></label>
+<button id="convert" type="button">Convert</button>
+<p id="convertResult" aria-live="polite"></p>
+</section>
+<section>
+<h2>Live prices</h2>
+<table>
+<thead><tr><th>Rank</th><th>Coin</th><th>USD</th><th>NGN</th><th>24h</th><th>Watch</th></tr></thead>
+<tbody id="prices"></tbody>
+</table>
+<p>Data by CoinGecko.</p>
+</section>
+<section>
+<h2>Watchlist</h2>
+<ul id="watchlist"></ul>
+</section>
+<section>
+<h2>Savings goal tracker</h2>
+<p>Tracking only. No money moves and nothing is bought.</p>
+<label>Goal name <input id="goalName" type="text" placeholder="New phone"></label>
+<label>Target (NGN) <input id="goalTarget" type="number" min="0" placeholder="300000"></label>
+<label>Saved so far (NGN) <input id="goalSaved" type="number" min="0" placeholder="50000"></label>
+<button id="goalBtn" type="button">Update goal</button>
+<progress id="goalBar" max="100" value="0"></progress>
+<p id="goalResult" aria-live="polite"></p>
+</section>
+<section>
+<h2>Solana wallet viewer (read-only)</h2>
+<p>Paste a public Solana address to see its SOL balance. Never enter a seed phrase or private key. Nothing is signed.</p>
+<label>Public address <input id="solAddress" type="text" placeholder="Solana public address"></label>
+<button id="solBtn" type="button">View balance</button>
+<p id="solResult" aria-live="polite"></p>
+</section>
+<section>
+<h2>Beginner guide</h2>
+<ul>
+<li>Crypto prices move up and down. Only use money you can afford to lose.</li>
+<li>USDT and USDC are stablecoins designed to track the US dollar.</li>
+<li>Your public address is safe to share. Your seed phrase and private key are not.</li>
+<li>Start small, check fees, and double-check addresses before sending.</li>
+</ul>
+</section>
+</main>
+<footer><p>SpendWise Crypto is for learning and budgeting. It is not financial advice. Data by CoinGecko.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
